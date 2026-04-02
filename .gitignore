@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual
+venv/
+.env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Arquivos de dados
+*.csv
+*.txt
+
+# Saídas e resultados
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Pastas específicas do projeto
+Arquivos/
+resultados/
+plots/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Outros
+*.bak
+*.tmp
